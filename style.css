@@ -30,7 +30,6 @@ Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, feature
 a {
 	text-decoration-thickness: 1.5px !important;
 	text-underline-offset: .3em;
-	font-weight: 500;
 }
 
 .wp-block-button__link {
@@ -115,4 +114,8 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
 }
 .wp-block-navigation .wp-block-navigation-submenu .wp-block-navigation-item:not(:last-child) {
 	margin-bottom: 0;
+}
+
+.wp-block-navigation .wp-block-page-list, .wp-block-navigation__container, .wp-block-navigation__responsive-close, .wp-block-navigation__responsive-container, .wp-block-navigation__responsive-container-content, .wp-block-navigation__responsive-dialog {
+	gap: 0;
 }
