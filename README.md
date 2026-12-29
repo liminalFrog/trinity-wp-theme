@@ -1,18 +1,21 @@
 # Trinity Metalworks Theme
-### From WordPress's "Twenty Twenty-Five"
 
 Forked for `trinitymetalworks.com`
 
 ## Installation
-Move into theme directory and clone this repository:
 
-```
-cd trinitymetalworks.com/wp-content/themes/twentytwentyfive
-git clone https://github.com/liminalFrog/trinity-wp-theme.git
-```
-Now you can simply pull to update the existing stylesheet.
-```
-git pull
-```
-## Updating
-When updating the WordPress theme, the stylesheet might get overwritten.  Just repeat the steps above.
+Log in to `[trinity.pro/wp-admin](https://trinity.pro/wp-admin)`. Go to `Appearance > Editor`.
+
+Click on `Styles` and in the top right three button menu, select `Additional Styles`.
+
+<img src="screenshot.png" alt="Screenshot" title="Additional styles location" />
+
+### In GitHub
+
+Open `style.css` and copy its contents.
+
+### In trinity.pro
+
+Paste them into the Additional Styles window.
+
+`Ctrl + S` to save the styles.
