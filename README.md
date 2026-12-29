@@ -4,7 +4,7 @@ Forked for `trinitymetalworks.com`
 
 ## Installation
 
-Log in to `[trinity.pro/wp-admin](https://trinity.pro/wp-admin)`. Go to `Appearance > Editor`.
+Log in to [trinity.pro/wp-admin](https://trinity.pro/wp-admin). Go to `Appearance > Editor`.
 
 Click on `Styles` and in the top right three button menu, select `Additional Styles`.
 
